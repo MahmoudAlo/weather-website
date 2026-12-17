@@ -1,0 +1,29 @@
+
+{
+  "city": "City",
+  "selectCity": "Select City",
+  "weather": "Weather Condition",
+  "windSpeed": "Wind Speed",
+  "humidity": "Humidity",
+  "minTemp": "Minimum Temperature",
+  "maxTemp": "Maximum Temperature",
+  "loading": "Loading weather...",
+  "error": "Failed to load weather data",
+  "language": "AR",
+  "cities": {
+    "aleppo": "Aleppo",
+    "damascus": "Damascus",
+    "homs": "Homs",
+    "latakia": "Latakia",
+    "istanbul": "Istanbul",
+    "cairo": "Cairo",
+    "riyadh": "Riyadh",
+    "mecca": "Mecca",
+    "beirut": "Beirut",
+    "amman": "Amman",
+    "jerusalem": "Jerusalem",
+    "baghdad": "Baghdad",
+    "erbil": "Erbil",
+    "medina": "Medina"
+  }
+}
